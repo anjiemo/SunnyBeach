@@ -72,6 +72,7 @@ dependencyResolutionManagement {
             maven {
                 url = uri("https://repo.huaweicloud.com/repository/maven")
                 excludeUnmirrored()
+                content { excludeGroupByRegex("com\\.github\\..*") }
             }
         }
         // 官方仓库优先，避免 androidx 等依赖误走 JitPack 导致 CI 超时

@@ -40,7 +40,7 @@ class SobIEDetailActivity : AppActivity() {
     }
 
     private fun LineChart.initLineData() {
-        val yValues = arrayListOf<Entry>()
+        val yValues = arrayListOf<Entry<Nothing>>()
         repeat(20) {
             yValues.add(Entry(it * 1f, (10..20).random() * 1f))
         }
@@ -54,13 +54,13 @@ class SobIEDetailActivity : AppActivity() {
     private fun LineChart.initLineChart() {
         xAxis.apply {
             position = XAxis.XAxisPosition.BOTTOM
-            setDrawGridLines(false)
+            isDrawGridLinesEnabled = false
             labelCount = 20
             val xLabels = arrayListOf<String>()
             repeat(20) { xLabels.add((it + 1).toString()) }
             valueFormatter = IndexAxisValueFormatter(xLabels)
         }
-        axisLeft.setDrawGridLines(false)
+        axisLeft.isDrawGridLinesEnabled = false
         axisRight.isEnabled = false
     }
 

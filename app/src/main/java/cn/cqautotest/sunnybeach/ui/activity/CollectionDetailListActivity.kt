@@ -45,7 +45,7 @@ class CollectionDetailListActivity : PagingActivity() {
     override fun initView() {
         super.initView()
         with(mBinding) {
-            titleBar.title = collectionItem.name
+            titleBar.setTitle(collectionItem.name)
             pagingRecyclerView.addItemDecoration(UniversalSpaceDecoration(mainSpace = 4.dp, crossSpace = 0))
         }
     }

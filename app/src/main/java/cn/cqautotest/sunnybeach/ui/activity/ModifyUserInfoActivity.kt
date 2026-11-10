@@ -38,7 +38,7 @@ class ModifyUserInfoActivity : AppActivity() {
     override fun getLayoutId(): Int = R.layout.modify_user_info_activity
 
     override fun initView() {
-        mBinding.titleBar.title = modifyType.title
+        mBinding.titleBar.setTitle(modifyType.title)
         mBinding.etInputContent.hint = when (modifyType) {
             ModifyType.COMPANY -> "xxx科技/网络/技术有限公司"
             ModifyType.JOB -> "xxx工程师/设计师/技术专家"

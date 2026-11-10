@@ -51,7 +51,7 @@ interface TitleBarAction : OnTitleBarListener {
      * 设置标题栏的标题
      */
     fun setTitle(title: CharSequence?) {
-        getTitleBar()?.title = title
+        getTitleBar()?.setTitle(title)
     }
 
     /**
@@ -62,7 +62,7 @@ interface TitleBarAction : OnTitleBarListener {
     }
 
     fun setLeftTitle(text: CharSequence?) {
-        getTitleBar()?.leftTitle = text
+        getTitleBar()?.setLeftTitle(text)
     }
 
     fun getLeftTitle(): CharSequence? {
@@ -77,7 +77,7 @@ interface TitleBarAction : OnTitleBarListener {
     }
 
     fun setRightTitle(text: CharSequence?) {
-        getTitleBar()?.rightTitle = text
+        getTitleBar()?.setRightTitle(text)
     }
 
     fun getRightTitle(): CharSequence? {

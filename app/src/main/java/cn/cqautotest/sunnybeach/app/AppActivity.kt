@@ -160,7 +160,7 @@ abstract class AppActivity : BaseActivity(), Init,
      */
     override fun setTitle(title: CharSequence?) {
         super<BaseActivity>.setTitle(title)
-        getTitleBar()?.title = title
+        getTitleBar()?.setTitle(title)
     }
 
     override fun getTitleBar(): TitleBar? {

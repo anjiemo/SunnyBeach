@@ -41,7 +41,7 @@ class ReportActivity : AppActivity() {
     override fun getLayoutId(): Int = R.layout.report_activity
 
     override fun initView() {
-        mBinding.titleBar.title = "举报${reportType.title}"
+        mBinding.titleBar.setTitle("举报${reportType.title}")
     }
 
     override fun initData() {

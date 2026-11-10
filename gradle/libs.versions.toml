@@ -1,22 +1,22 @@
 [versions]
 # Gradle 和 Android 相关版本
-agp = "9.4.0"
-kotlin = "2.4.20"
-ksp = "2.3.12"
+agp = "9.5.1"
+kotlin = "2.4.21"
+ksp = "2.3.13"
 hilt = "2.60.1"
 androidAop = "2.7.6"
 
 # AndroidX 核心库
-androidxCore = "1.19.0"
+androidxCore = "1.19.1"
 androidxAppcompat = "1.8.0"
 androidxActivity = "1.13.0"
-androidxFragment = "1.9.0"
+androidxFragment = "1.9.1"
 androidxLifecycle = "2.11.0"
 androidxRoom = "2.8.5"
-androidxPaging = "3.5.1"
-androidxNavigation = "2.10.1"
-androidxWork = "2.11.2"
-androidxPalette = "1.0.0"
+androidxPaging = "3.5.3"
+androidxNavigation = "2.10.2"
+androidxWork = "2.12.0"
+androidxPalette = "1.1.0"
 
 # Compose 相关
 composeBom = "2026.09.00"
@@ -28,17 +28,17 @@ material = "1.14.0"
 kotlinxCoroutines = "1.11.0"
 
 # 网络库
-okhttp = "5.5.0"
+okhttp = "5.5.1"
 recyclerview = "1.4.0"
 retrofit = "3.0.0"
-gson = "2.14.0"
+gson = "2.15.0"
 
 # 图片加载
 glide = "5.0.9"
-coil = "3.6.2"
+coil = "3.6.3"
 
 # 友盟和微信
-umengCommon = "9.9.9"
+umengCommon = "10.0.1"
 umengAsms = "1.8.7.2"
 umengShare = "7.3.7"
 wechatSdk = "6.8.40"
@@ -49,16 +49,16 @@ viewfinderview = "1.4.0"
 zxing = "3.5.4"
 
 # 第三方 UI 库
-titleBar = "10.8"
-toaster = "15.0"
-shapeView = "11.0"
+titleBar = "11.0"
+toaster = "15.2"
+shapeView = "11.3"
 immersionBar = "3.3.3"
 photoView = "2.3.0"
 lottie = "6.7.1"
 smartRefresh = "3.0.0-alpha"
 circleIndicator = "2.1.6"
 banner = "2.2.3"
-baseRecyclerViewAdapter = "4.4.1"
+baseRecyclerViewAdapter = "4.4.2"
 expandableLayout = "2.9.2"
 basePopup = "3.2.1"
 xpopup = "2.10.0"
@@ -68,9 +68,9 @@ xxPermissions = "28.3"
 easyHttp = "13.8"
 gsonFactory = "10.8"
 timber = "5.0.1"
-mmkv = "2.4.2"
+mmkv = "2.4.3"
 utilcodex = "1.31.1"
-luban = "2.0.2"
+luban = "2.0.3"
 vbpd = "2.0.4"
 longan = "1.1.1"
 easyWindow = "15.8"
@@ -78,15 +78,15 @@ easyWindow = "15.8"
 easyFloat = "2.0.4"
 
 # Bugly
-bugly = "4.1.9.3"
+bugly = "4.1.9.7"
 
 # Hidden API Bypass
-hiddenapibypass = "6.1"
+hiddenapibypass = "6.2"
 
-media3 = "1.11.0"
+media3 = "1.11.1"
 
 # 图表库
-mpAndroidChart = "v3.1.0"
+mpAndroidChart = "v4.0.1"
 
 # 测试库
 junit = "4.13.2"
@@ -237,7 +237,7 @@ androidx-media3-ui = { group = "androidx.media3", name = "media3-ui", version.re
 androidx-media3-common = { group = "androidx.media3", name = "media3-common", version.ref = "media3" }
 
 # 图表库
-mpandroidchart = { group = "com.github.PhilJay", name = "MPAndroidChart", version.ref = "mpAndroidChart" }
+mpandroidchart = { group = "com.github.PhilJay.MPAndroidChart", name = "MPChartLib", version.ref = "mpAndroidChart" }
 
 # Compose BOM
 compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }

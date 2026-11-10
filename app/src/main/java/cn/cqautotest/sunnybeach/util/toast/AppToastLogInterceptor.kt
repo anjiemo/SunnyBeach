@@ -11,7 +11,7 @@ import com.hjq.toast.ToastLogInterceptor
  */
 class AppToastLogInterceptor : ToastLogInterceptor() {
 
-    override fun filterClass(clazz: Class<*>?): Boolean {
+    override fun filterClass(clazz: Class<*>): Boolean {
         return super.filterClass(clazz) || getDefaultImplClass(ToastAction::class.java) == clazz
     }
 

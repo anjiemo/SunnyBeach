@@ -27,8 +27,12 @@ convention plugin (`sunnybeach.android.application` / `sunnybeach.android.librar
   repositories in both the root `buildscript` and `build-logic/settings.gradle.kts`. CI uses
   official repositories. Gradle does not switch repositories after selecting module metadata
   if that repository subsequently fails to serve an artifact (for example HTTP 403).
+  Exclude `com.github.*` from the Huawei dependency mirror: some modules have POM metadata
+  but no AAR there. Keep plugin repository filters unchanged.
 - When upgrading the Wrapper, verify the mirror archive against the official distribution
   SHA-256 and update `distributionSha256Sum` alongside `distributionUrl`.
+- Verify upstream tags when version metadata appears stale. Never downgrade an existing
+  dependency to reach a stable release; keep it until a newer stable version is available.
 - Validate dependency upgrades with `gradlew.bat :app:assembleDebug :app:lintDebug` (or
   `./gradlew` on Unix). Do not run the production API scripts listed below as regression tests.
 
