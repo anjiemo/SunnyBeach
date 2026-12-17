@@ -1,5 +1,5 @@
-# 本仓库 core.autocrlf=true。文本文件统一以 CRLF 检出。
-* text=auto eol=crlf
+# 文本文件统一使用 LF 换行符
+* text=auto eol=lf
 
 # git hooks 必须以 LF 检出，
 # 否则 CRLF 的 shebang 会让 Linux/macOS 报 `bad interpreter: /bin/sh^M`
