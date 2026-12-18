@@ -30,6 +30,7 @@ import kotlin.math.max
  * @property includeTop 是否包含列表顶部边缘的间距。
  * @property includeEnd 是否包含列表结束边缘的间距（垂直布局为右边缘，水平布局为右边缘）。
  * @property includeBottom 是否包含列表底部边缘的间距。
+ * @property excludedViewTypes 跳过间距设置的列表项类型，使用父适配器的类型值。
  */
 class UniversalSpaceDecoration(
     @param:Px private val mainSpace: Int,
@@ -38,12 +39,17 @@ class UniversalSpaceDecoration(
     private val includeStart: Boolean = true,
     private val includeTop: Boolean = true,
     private val includeEnd: Boolean = true,
-    private val includeBottom: Boolean = true
+    private val includeBottom: Boolean = true,
+    private val excludedViewTypes: Set<Int> = emptySet()
 ) : RecyclerView.ItemDecoration() {
 
     override fun getItemOffsets(rect: Rect, view: View, parent: RecyclerView, state: RecyclerView.State) {
         val position = parent.getChildAdapterPosition(view)
         if (position == RecyclerView.NO_POSITION || state.itemCount == 0) return
+        if (parent.adapter?.getItemViewType(position) in excludedViewTypes) {
+            rect.setEmpty()
+            return
+        }
 
         // GridLayoutManager是LinearLayoutManager的子类，所以我们可以同时处理 LinearLayoutManager 和 GridLayoutManager
         val layoutManager = parent.layoutManager as? LinearLayoutManager ?: return
